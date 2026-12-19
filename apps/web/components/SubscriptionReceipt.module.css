@@ -16,7 +16,7 @@
 }
 
 .line dt {
-  color: var(--ink-soft);
+  color: var(--muted);
 }
 
 .line dd {
@@ -30,10 +30,10 @@
 }
 
 .perInterval {
-  font-family: var(--font-body);
+  font-family: var(--font);
   font-weight: 400;
   font-size: 13px;
-  color: var(--ink-faint);
+  color: var(--char-400);
 }
 
 .mono {
@@ -43,7 +43,7 @@
 }
 
 .empty {
-  color: var(--ink-faint);
+  color: var(--char-400);
   font-size: 14px;
   margin: 0;
 }

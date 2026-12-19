@@ -6,13 +6,13 @@
 
 .loading,
 .error {
-  color: var(--ink-faint);
+  color: var(--char-400);
   font-family: var(--font-mono);
   font-size: 14px;
 }
 
 .error {
-  color: var(--stamp-danger);
+  color: var(--error);
 }
 
 .header {
@@ -30,7 +30,7 @@
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--brand);
+  color: var(--primary);
 }
 
 .title {
@@ -42,7 +42,7 @@
 
 .generated {
   font-size: 12px;
-  color: var(--ink-faint);
+  color: var(--char-400);
 }
 
 /* ── Metric cards row ─────────────────────────────────────── */
@@ -63,10 +63,10 @@
 }
 
 .panel {
-  background: var(--paper-raised);
+  background: var(--bg);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  box-shadow: var(--shadow-card);
+  box-shadow: var(--shadow);
   padding: 16px 18px;
   min-width: 0;
 }
@@ -96,7 +96,7 @@
   font-size: 11px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--ink-soft);
+  color: var(--muted);
   font-weight: 600;
 }
 
@@ -111,7 +111,7 @@
 .table th {
   text-align: left;
   font-weight: 600;
-  color: var(--ink-faint);
+  color: var(--char-400);
   border-bottom: 1px solid var(--line-strong);
   padding: 6px 8px;
   font-size: 12px;
@@ -135,20 +135,20 @@
 }
 
 .up {
-  color: var(--stamp-live);
+  color: var(--ok);
 }
 
 .down {
-  color: var(--stamp-danger);
+  color: var(--error);
 }
 
 .dim {
-  color: var(--ink-faint);
+  color: var(--char-400);
   font-size: 12.5px;
 }
 
 .emptyRow {
-  color: var(--ink-soft);
+  color: var(--muted);
   font-size: 13.5px;
   margin: 4px 0;
 }
@@ -158,11 +158,11 @@
 .churn {
   margin: 12px 0 0;
   font-size: 13px;
-  color: var(--ink-soft);
+  color: var(--muted);
 }
 
 .churnHint {
-  color: var(--ink-faint);
+  color: var(--char-400);
   font-size: 12px;
 }
 
@@ -188,17 +188,17 @@
   width: 9px;
   height: 9px;
   border-radius: 50%;
-  background: var(--stamp-neutral);
+  background: var(--muted);
   flex-shrink: 0;
 }
 
-.st-live .dot { background: var(--stamp-live); }
-.st-past_due .dot { background: var(--stamp-warn); }
-.st-grace_period .dot { background: var(--stamp-warn); }
-.st-suspended .dot { background: var(--stamp-danger); }
+.st-live .dot { background: var(--ok); }
+.st-past_due .dot { background: var(--warn); }
+.st-grace_period .dot { background: var(--warn); }
+.st-suspended .dot { background: var(--error); }
 .st-draft .dot,
 .st-preview .dot,
-.st-archived .dot { background: var(--stamp-neutral); }
+.st-archived .dot { background: var(--muted); }
 
 .count {
   margin-left: auto;
@@ -206,7 +206,7 @@
 }
 
 .noneLive {
-  color: var(--ink-soft);
+  color: var(--muted);
 }
 
 /* ── Ops panel ────────────────────────────────────────────── */
@@ -233,12 +233,12 @@
 }
 
 .failedItem {
-  color: var(--stamp-warn);
+  color: var(--warn);
 }
 
 .footer {
   margin-top: 28px;
   text-align: center;
   font-size: 12px;
-  color: var(--ink-faint);
+  color: var(--char-400);
 }

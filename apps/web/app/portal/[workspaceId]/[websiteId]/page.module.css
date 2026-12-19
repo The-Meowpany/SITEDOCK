@@ -16,12 +16,12 @@
   font-size: 11px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--ink-faint);
+  color: var(--char-400);
   cursor: pointer;
 }
 
 .logout:hover {
-  color: var(--stamp-danger);
+  color: var(--error);
 }
 
 .wrap {
@@ -41,7 +41,7 @@
   margin: 0 0 22px;
   font-family: var(--font-mono);
   font-size: 13px;
-  color: var(--ink-faint);
+  color: var(--char-400);
 }
 
 .stampSlot {
@@ -59,20 +59,20 @@
 .loading {
   font-family: var(--font-mono);
   font-size: 13px;
-  color: var(--ink-faint);
+  color: var(--char-400);
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
 .error {
   font-size: 14px;
-  color: var(--stamp-danger);
+  color: var(--error);
 }
 
 .tierNote {
   margin: 10px 0 0;
   font-size: 13px;
-  color: var(--ink-soft);
+  color: var(--muted);
 }
 
 .charges {
@@ -94,10 +94,10 @@
 .chargeStatus {
   font-family: var(--font-mono);
   font-size: 11.5px;
-  color: var(--ink-faint);
+  color: var(--char-400);
   white-space: nowrap;
 }
 
 .paid {
-  color: var(--stamp-live);
+  color: var(--ok);
 }

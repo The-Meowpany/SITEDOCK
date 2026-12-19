@@ -5,7 +5,7 @@
 }
 
 .hint {
-  color: var(--ink-faint);
+  color: var(--char-400);
   font-family: var(--font-mono);
   font-size: 13px;
 }

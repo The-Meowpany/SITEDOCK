@@ -8,7 +8,7 @@
 
 .fieldLabel {
   font-size: 12px;
-  color: var(--ink-soft);
+  color: var(--muted);
 }
 
 .input,
@@ -24,7 +24,7 @@
 
 .input:focus,
 .select:focus {
-  border-color: var(--brand);
+  border-color: var(--primary);
   outline: none;
 }
 
@@ -44,7 +44,7 @@
 
 .btnPrimary {
   composes: btn;
-  background: var(--brand);
+  background: var(--primary);
   color: #fff;
 }
 
@@ -56,23 +56,23 @@
   composes: btn;
   background: transparent;
   border-color: var(--line-strong);
-  color: var(--ink-soft);
+  color: var(--muted);
 }
 
 .btnGhost:hover:not(:disabled) {
-  border-color: var(--brand);
-  color: var(--brand);
+  border-color: var(--primary);
+  color: var(--primary);
 }
 
 .btnDanger {
   composes: btn;
   background: transparent;
-  border-color: var(--stamp-danger);
-  color: var(--stamp-danger);
+  border-color: var(--error);
+  color: var(--error);
 }
 
 .btnDanger:hover:not(:disabled) {
-  background: var(--stamp-danger);
+  background: var(--error);
   color: #fff;
 }
 
@@ -87,5 +87,5 @@
   font-family: var(--font-mono);
   font-size: 11px;
   word-break: break-all;
-  color: var(--ink-faint);
+  color: var(--char-400);
 }

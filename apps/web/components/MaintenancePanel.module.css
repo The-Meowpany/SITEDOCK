@@ -1,5 +1,5 @@
 .empty {
-  color: var(--ink-faint);
+  color: var(--char-400);
   font-size: 14px;
   margin: 0 0 20px;
 }
@@ -17,7 +17,7 @@
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 12px 14px;
-  background: var(--paper);
+  background: var(--soft);
 }
 
 .itemHeader {
@@ -35,7 +35,7 @@
 .itemDescription {
   margin: 6px 0 0;
   font-size: 13.5px;
-  color: var(--ink-soft);
+  color: var(--muted);
   line-height: 1.45;
 }
 
@@ -43,7 +43,7 @@
   margin: 8px 0 0;
   font-family: var(--font-mono);
   font-size: 13px;
-  color: var(--stamp-warn);
+  color: var(--warn);
 }
 
 .actions {
@@ -59,7 +59,7 @@
   color: var(--ink);
   border-radius: var(--radius);
   padding: 8px 14px;
-  font-family: var(--font-body);
+  font-family: var(--font);
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
@@ -68,7 +68,7 @@
 .actionPrimary {
   border-color: var(--ink);
   background: var(--ink);
-  color: var(--paper);
+  color: var(--soft);
 }
 
 .action:hover:not(:disabled) {
@@ -93,22 +93,22 @@
 
 .status_OPEN,
 .status_WAITING_CLIENT {
-  color: var(--stamp-neutral);
+  color: var(--muted);
 }
 
 .status_IN_PROGRESS,
 .status_PENDING_PAYMENT,
 .status_PAID {
-  color: var(--stamp-warn);
+  color: var(--warn);
 }
 
 .status_COMPLETED,
 .status_APPROVED {
-  color: var(--stamp-live);
+  color: var(--ok);
 }
 
 .status_CANCELED {
-  color: var(--stamp-danger);
+  color: var(--error);
 }
 
 .form {
@@ -128,33 +128,33 @@
 
 .input,
 .textarea {
-  font-family: var(--font-body);
+  font-family: var(--font);
   font-size: 14px;
   padding: 10px 12px;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
-  background: var(--paper-raised);
+  background: var(--bg);
   color: var(--ink);
   resize: vertical;
 }
 
 .input:focus,
 .textarea:focus {
-  outline: 2px solid var(--brand);
+  outline: 2px solid var(--primary);
   outline-offset: 1px;
-  border-color: var(--brand);
+  border-color: var(--primary);
 }
 
 .error {
   margin: 0;
   font-size: 13px;
-  color: var(--stamp-danger);
+  color: var(--error);
 }
 
 .submit {
   align-self: flex-start;
   background: var(--ink);
-  color: var(--paper);
+  color: var(--soft);
   border: none;
   border-radius: var(--radius);
   padding: 10px 20px;
@@ -176,7 +176,7 @@
 .coverageNote {
   margin: 0 0 14px;
   font-size: 13px;
-  color: var(--brand);
+  color: var(--primary);
   background: var(--brand-soft);
   border: 1px solid var(--line);
   border-radius: var(--radius);

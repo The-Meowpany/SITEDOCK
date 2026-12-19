@@ -17,14 +17,14 @@
 
 .mark {
   font-size: 22px;
-  color: var(--brand);
+  color: var(--primary);
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
   width: 38px;
   height: 38px;
   display: grid;
   place-items: center;
-  background: var(--paper-raised);
+  background: var(--bg);
 }
 
 .eyebrow {
@@ -33,13 +33,13 @@
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--brand);
+  color: var(--primary);
 }
 
 .subtitle {
   margin: 1px 0 0;
   font-size: 13px;
-  color: var(--ink-soft);
+  color: var(--muted);
 }
 
 .session {
@@ -51,13 +51,13 @@
 .email {
   font-family: var(--font-mono);
   font-size: 12px;
-  color: var(--ink-faint);
+  color: var(--char-400);
 }
 
 .logout {
   border: 1px solid var(--line-strong);
   background: transparent;
-  color: var(--ink-soft);
+  color: var(--muted);
   border-radius: var(--radius);
   padding: 6px 14px;
   font-size: 13px;
@@ -65,6 +65,6 @@
 }
 
 .logout:hover {
-  border-color: var(--brand);
-  color: var(--brand);
+  border-color: var(--primary);
+  color: var(--primary);
 }

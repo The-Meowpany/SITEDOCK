@@ -9,7 +9,7 @@
 }
 
 .bar {
-  fill: var(--brand);
+  fill: var(--primary);
 }
 
 .barEmpty {
@@ -32,7 +32,7 @@
   grid-auto-columns: 1fr;
   font-family: var(--font-mono);
   font-size: 10.5px;
-  color: var(--ink-faint);
+  color: var(--char-400);
   letter-spacing: 0.04em;
 }
 
@@ -43,11 +43,11 @@
 .total {
   font-family: var(--font-mono);
   font-size: 13px;
-  color: var(--ink-soft);
+  color: var(--muted);
 }
 
 .hint {
   margin: 0;
   font-size: 12px;
-  color: var(--stamp-warn);
+  color: var(--warn);
 }

@@ -17,21 +17,21 @@
   font-family: var(--font-mono);
   font-size: 12.5px;
   letter-spacing: 0.04em;
-  color: var(--ink-soft);
+  color: var(--muted);
   border-radius: var(--radius);
   padding: 7px 14px;
   border: 1px solid transparent;
 }
 
 .navItem:hover {
-  color: var(--brand);
-  background: var(--paper-raised);
+  color: var(--primary);
+  background: var(--bg);
 }
 
 .active {
-  color: var(--brand);
+  color: var(--primary);
   border-color: var(--line-strong);
-  background: var(--paper-raised);
+  background: var(--bg);
   font-weight: 600;
 }
 

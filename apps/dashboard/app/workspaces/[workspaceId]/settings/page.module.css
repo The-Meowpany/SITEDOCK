@@ -14,7 +14,7 @@
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--brand);
+  color: var(--primary);
 }
 
 .title {
@@ -27,7 +27,7 @@
 .intro {
   max-width: 720px;
   margin: 0 0 18px;
-  color: var(--ink-soft);
+  color: var(--muted);
   font-size: 14px;
   line-height: 1.55;
 }
@@ -42,22 +42,22 @@
 }
 
 .error {
-  color: var(--stamp-danger);
+  color: var(--error);
   background: #f7e9e6;
   border-color: #e3c4be;
 }
 
 .notice {
-  color: var(--brand);
+  color: var(--primary);
   background: var(--brand-soft);
   border-color: #c5d8cd;
 }
 
 .secretPanel {
-  background: var(--paper-raised);
+  background: var(--bg);
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
-  box-shadow: var(--shadow-card);
+  box-shadow: var(--shadow);
   padding: 16px 18px;
   margin-bottom: 14px;
 }
@@ -68,13 +68,13 @@
   font-size: 11px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--ink-soft);
+  color: var(--muted);
   font-weight: 600;
 }
 
 .secretHint {
   margin: 0 0 10px;
-  color: var(--ink-soft);
+  color: var(--muted);
   font-size: 13px;
 }
 
@@ -89,7 +89,7 @@
   flex: 1;
   min-width: 240px;
   padding: 9px 10px;
-  background: var(--paper);
+  background: var(--soft);
   border: 1px dashed var(--line-strong);
   border-radius: var(--radius);
   font-family: var(--font-mono);
@@ -111,10 +111,10 @@
 }
 
 .panel {
-  background: var(--paper-raised);
+  background: var(--bg);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  box-shadow: var(--shadow-card);
+  box-shadow: var(--shadow);
   padding: 16px 18px;
   min-width: 0;
 }
@@ -135,7 +135,7 @@
   gap: 6px;
   font-size: 12.5px;
   font-weight: 600;
-  color: var(--ink-soft);
+  color: var(--muted);
 }
 
 .input {
@@ -143,14 +143,14 @@
   padding: 8px 9px;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
-  background: var(--paper);
+  background: var(--soft);
   color: var(--ink);
   font: inherit;
   font-weight: 400;
 }
 
 .input:focus-visible {
-  outline: 2px solid var(--brand);
+  outline: 2px solid var(--primary);
   outline-offset: 1px;
 }
 
@@ -168,7 +168,7 @@
   margin-bottom: 2px;
   font-size: 12.5px;
   font-weight: 600;
-  color: var(--ink-soft);
+  color: var(--muted);
 }
 
 .check {
@@ -176,7 +176,7 @@
   align-items: flex-start;
   gap: 8px;
   font-size: 12.5px;
-  color: var(--ink-soft);
+  color: var(--muted);
   line-height: 1.45;
 }
 
@@ -188,7 +188,7 @@
   padding: 7px 13px;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
-  background: var(--paper-raised);
+  background: var(--bg);
   color: var(--ink);
   font-family: var(--font-mono);
   font-size: 12px;
@@ -197,8 +197,8 @@
 }
 
 .button:hover:not(:disabled) {
-  border-color: var(--brand);
-  color: var(--brand);
+  border-color: var(--primary);
+  color: var(--primary);
 }
 
 .button:disabled {
@@ -208,25 +208,25 @@
 
 .primary {
   align-self: flex-start;
-  background: var(--brand);
-  border-color: var(--brand);
+  background: var(--primary);
+  border-color: var(--primary);
   color: #fff;
 }
 
 .primary:hover:not(:disabled) {
-  background: #245645;
+  background: var(--primary-hover);
   color: #fff;
 }
 
 .danger {
-  color: var(--stamp-danger);
+  color: var(--error);
   border-color: #d9b8b2;
 }
 
 .danger:hover:not(:disabled) {
   color: #fff;
-  background: var(--stamp-danger);
-  border-color: var(--stamp-danger);
+  background: var(--error);
+  border-color: var(--error);
 }
 
 .table {
@@ -238,7 +238,7 @@
 .table th {
   text-align: left;
   font-weight: 600;
-  color: var(--ink-faint);
+  color: var(--char-400);
   border-bottom: 1px solid var(--line-strong);
   padding: 6px 8px;
   font-size: 11.5px;
@@ -277,19 +277,19 @@
 }
 
 .active {
-  color: var(--stamp-live);
+  color: var(--ok);
   background: var(--brand-soft);
   border-color: #c5d8cd;
 }
 
 .revoked {
-  color: var(--stamp-neutral);
-  background: var(--paper);
+  color: var(--muted);
+  background: var(--soft);
   border-color: var(--line-strong);
 }
 
 .muted {
   margin: 0;
-  color: var(--ink-faint);
+  color: var(--char-400);
   font-size: 13px;
 }

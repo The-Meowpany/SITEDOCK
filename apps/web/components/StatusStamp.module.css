@@ -32,20 +32,20 @@
 }
 
 .live {
-  color: var(--stamp-live);
+  color: var(--ok);
 }
 
 .warn {
-  color: var(--stamp-warn);
+  color: var(--warn);
 }
 
 .danger {
-  color: var(--stamp-danger);
+  color: var(--error);
   transform: rotate(3deg);
 }
 
 .neutral {
-  color: var(--stamp-neutral);
+  color: var(--muted);
 }
 
 .stampLabel {
@@ -77,6 +77,6 @@
 .note {
   margin: 0;
   font-size: 14px;
-  color: var(--ink-soft);
+  color: var(--muted);
   max-width: 34ch;
 }

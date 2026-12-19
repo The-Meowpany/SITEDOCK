@@ -9,10 +9,10 @@
 .card {
   width: 100%;
   max-width: 360px;
-  background: var(--paper-raised);
+  background: var(--bg);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  box-shadow: var(--shadow-card);
+  box-shadow: var(--shadow);
   padding: 32px;
 }
 
@@ -22,7 +22,7 @@
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--brand);
+  color: var(--primary);
 }
 
 .title {
@@ -35,7 +35,7 @@
 .subtitle {
   margin: 0 0 24px;
   font-size: 14px;
-  color: var(--ink-soft);
+  color: var(--muted);
 }
 
 .form {
@@ -49,34 +49,35 @@
   flex-direction: column;
   gap: 6px;
   font-size: 13px;
-  color: var(--ink-soft);
+  color: var(--muted);
 }
 
 .field input {
-  font-family: var(--font-body);
+  font-family: var(--font);
   font-size: 15px;
   padding: 10px 12px;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
-  background: var(--paper);
+  background: var(--soft);
   color: var(--ink);
 }
 
 .field input:focus {
-  outline: 2px solid var(--brand);
+  outline: 2px solid var(--primary);
   outline-offset: 1px;
-  border-color: var(--brand);
+  border-color: var(--primary);
 }
 
 .error {
   margin: 0;
   font-size: 13px;
-  color: var(--stamp-danger);
+  color: var(--error);
 }
 
 .submit {
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--button);
+  color: var(--primary-ink);
+  box-shadow: 0 1px 0 rgb(255 255 255 / 14%) inset, 0 6px 12px -6px var(--button-glow);
   border: none;
   border-radius: var(--radius);
   padding: 11px 20px;
@@ -87,7 +88,7 @@
 }
 
 .submit:hover {
-  opacity: 0.88;
+  background: var(--button-hover);
 }
 
 .submit:disabled {

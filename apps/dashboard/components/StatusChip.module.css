@@ -9,14 +9,14 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--stamp-neutral);
+  background: var(--muted);
   flex-shrink: 0;
 }
 
-.live .dot { background: var(--stamp-live); }
-.past_due .dot, .grace_period .dot { background: var(--stamp-warn); }
-.suspended .dot { background: var(--stamp-danger); }
-.draft .dot, .preview .dot, .pending_approval .dot, .approved .dot, .archived .dot, .deleted .dot { background: var(--stamp-neutral); }
+.live .dot { background: var(--ok); }
+.past_due .dot, .grace_period .dot { background: var(--warn); }
+.suspended .dot { background: var(--error); }
+.draft .dot, .preview .dot, .pending_approval .dot, .approved .dot, .archived .dot, .deleted .dot { background: var(--muted); }
 
 /* Onboarding checklist for brand-new workspaces */
 .onboarding {
@@ -35,14 +35,14 @@
   align-items: baseline;
   gap: 10px;
   font-size: 13.5px;
-  color: var(--ink-soft);
+  color: var(--muted);
 }
 
 .onboarding li::before {
   content: counter(step);
   font-family: var(--font-mono);
   font-size: 11px;
-  color: var(--brand);
+  color: var(--primary);
   border: 1px solid currentColor;
   border-radius: 50%;
   width: 18px;

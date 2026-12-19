@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import { MeowpanyMark } from "@sitedock/brand";
 import styles from "./AppHeader.module.css";
 import { api } from "@/lib/api-client";
 import { useI18n } from "@/lib/i18n";
@@ -37,8 +38,8 @@ export function AppHeader({ subtitle }: AppHeaderProps) {
   return (
     <header className={styles.header}>
       <div className={styles.brand}>
-        <span className={styles.mark} aria-hidden>
-          S
+        <span className={styles.mark}>
+          <MeowpanyMark size={26} />
         </span>
         <div>
           <p className={styles.eyebrow}>{t("header.eyebrow")}</p>
