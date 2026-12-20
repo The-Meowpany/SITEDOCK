@@ -41,7 +41,7 @@ export class StripeRateLimitError extends Error {
 
 export interface StripeHttpClientOptions {
   secretKey: string;
-  apiBase?: string; // default: https://api.stripe.com — override para tests/sandbox proxies
+  apiBase?: string; // default: https://api.stripe.com — override for tests/sandbox proxies
   fetchImpl?: typeof fetch; // injectable for offline tests
 }
 
